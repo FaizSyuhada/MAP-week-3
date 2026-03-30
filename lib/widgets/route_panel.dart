@@ -87,19 +87,19 @@ class RoutePanel extends StatelessWidget {
             ),
           ),
           // Side buttons
-          Padding(
-            padding: const EdgeInsets.only(right: 6, top: 8, bottom: 8),
+          const Padding(
+            padding: EdgeInsets.only(right: 6, top: 8, bottom: 8),
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 _SideButton(
                   icon: Icons.person_add,
-                  backgroundColor: Colors.orange.shade700,
+                  backgroundColor: Color(0xFFF57C00),
                 ),
-                const SizedBox(height: 8),
+                SizedBox(height: 8),
                 _SideButton(
                   icon: Icons.person,
-                  backgroundColor: const Color(0xFF2A2A3A),
+                  backgroundColor: Color(0xFF2A2A3A),
                 ),
               ],
             ),
@@ -225,7 +225,7 @@ class _MapPainter extends CustomPainter {
 
     // Draw a simple route path based on fighter index (deterministic)
     final path = Path();
-    final steps = 6;
+    const steps = 6;
     final stepW = size.width / steps;
     final centerY = size.height / 2;
     final amplitude = size.height * 0.22;

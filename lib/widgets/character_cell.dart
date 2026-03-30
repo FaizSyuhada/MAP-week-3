@@ -63,7 +63,7 @@ class _CharacterCellState extends State<CharacterCell>
 
   @override
   Widget build(BuildContext context) {
-    final nameStyle = SmashColors.characterNameStyle(
+    final nameStyle = SmashTheme.characterNameStyle(
       fontSize: (widget.cellSize * 0.13).clamp(7.0, 11.0),
     );
 
